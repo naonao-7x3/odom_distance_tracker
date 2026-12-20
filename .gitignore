@@ -1,0 +1,9 @@
+# Copyright (c) 2026 naonao-7x3
+# SPDX-License-Identifier: Apache-2.0
+
+build/
+install/
+log/
+__pycache__/
+*.py[cod]
+.pytest_cache/
