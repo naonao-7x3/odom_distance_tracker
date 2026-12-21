@@ -1,4 +1,4 @@
-# Copyright (c) 2026 naonao-7x3
+# Copyright (c) 2026 Naomi Miura
 # SPDX-License-Identifier: Apache-2.0
 
 from glob import glob
@@ -17,7 +17,7 @@ setup(
     ],
     install_requires=["setuptools"],
     zip_safe=True,
-    maintainer="naonao-7x3",
+    maintainer="Naomi Miura",
     maintainer_email="342794798+naonao-7x3@users.noreply.github.com",
     description="Accumulate planar robot travel distance from ROS 2 odometry.",
     license="Apache-2.0",
