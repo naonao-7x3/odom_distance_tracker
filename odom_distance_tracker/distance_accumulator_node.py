@@ -1,4 +1,4 @@
-# Copyright (c) 2026 naonao-7x3
+# Copyright (c) 2026 Naomi Miura
 # SPDX-License-Identifier: Apache-2.0
 
 """ROS 2 node that publishes accumulated planar odometry distance."""
