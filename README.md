@@ -124,4 +124,6 @@ distance = sqrt((x2 - x1)^2 + (y2 - y1)^2)
 
 ## ライセンス
 
-Apache License 2.0 の下で公開します。詳細は `LICENSE` を参照してください。
+Copyright 2026 Naomi Miura
+
+このパッケージは Apache License 2.0 の下で公開しています。詳細は [LICENSE](LICENSE) を参照してください。
