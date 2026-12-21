@@ -1,11 +1,11 @@
 <?xml version="1.0"?>
-<!-- Copyright (c) 2026 naonao-7x3 -->
+<!-- Copyright (c) 2026 Naomi Miura -->
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 <package format="3">
   <name>odom_distance_tracker</name>
   <version>1.0.0</version>
   <description>Accumulate planar robot travel distance from nav_msgs/Odometry.</description>
-  <maintainer email="342794798+naonao-7x3@users.noreply.github.com">naonao-7x3</maintainer>
+  <maintainer email="342794798+naonao-7x3@users.noreply.github.com">Naomi Miura</maintainer>
   <license>Apache-2.0</license>
 
   <buildtool_depend>ament_python</buildtool_depend>
